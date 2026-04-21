@@ -1,0 +1,318 @@
+{
+  "rootPath": "/sdcard/Music",
+  "folders": {
+    "/sdcard/Music": {
+      "path": "/sdcard/Music",
+      "subfolders": [
+        { "name": "J-POP", "path": "/sdcard/Music/J-POP", "trackCount": 0, "hasSubfolders": true },
+        { "name": "Rock", "path": "/sdcard/Music/Rock", "trackCount": 0, "hasSubfolders": true },
+        { "name": "Classical", "path": "/sdcard/Music/Classical", "trackCount": 0, "hasSubfolders": true },
+        { "name": "Soundtracks", "path": "/sdcard/Music/Soundtracks", "trackCount": 3, "hasSubfolders": false }
+      ],
+      "trackUris": []
+    },
+    "/sdcard/Music/J-POP": {
+      "path": "/sdcard/Music/J-POP",
+      "subfolders": [
+        { "name": "Artist A", "path": "/sdcard/Music/J-POP/Artist A", "trackCount": 0, "hasSubfolders": true },
+        { "name": "Artist B", "path": "/sdcard/Music/J-POP/Artist B", "trackCount": 0, "hasSubfolders": true }
+      ],
+      "trackUris": []
+    },
+    "/sdcard/Music/J-POP/Artist A": {
+      "path": "/sdcard/Music/J-POP/Artist A",
+      "subfolders": [
+        {
+          "name": "Album One",
+          "path": "/sdcard/Music/J-POP/Artist A/Album One",
+          "trackCount": 4,
+          "hasSubfolders": false
+        },
+        {
+          "name": "Album Two",
+          "path": "/sdcard/Music/J-POP/Artist A/Album Two",
+          "trackCount": 3,
+          "hasSubfolders": false
+        }
+      ],
+      "trackUris": []
+    },
+    "/sdcard/Music/J-POP/Artist A/Album One": {
+      "path": "/sdcard/Music/J-POP/Artist A/Album One",
+      "subfolders": [],
+      "trackUris": [
+        "file:///sdcard/Music/J-POP/Artist A/Album One/01 - Sunlit Pavement.mp3",
+        "file:///sdcard/Music/J-POP/Artist A/Album One/02 - Paper Lantern.mp3",
+        "file:///sdcard/Music/J-POP/Artist A/Album One/03 - Tidebreak.mp3",
+        "file:///sdcard/Music/J-POP/Artist A/Album One/04 - Evening Ghost.mp3"
+      ]
+    },
+    "/sdcard/Music/J-POP/Artist A/Album Two": {
+      "path": "/sdcard/Music/J-POP/Artist A/Album Two",
+      "subfolders": [],
+      "trackUris": [
+        "file:///sdcard/Music/J-POP/Artist A/Album Two/01 - First Frost.mp3",
+        "file:///sdcard/Music/J-POP/Artist A/Album Two/02 - Glass Corridor.mp3",
+        "file:///sdcard/Music/J-POP/Artist A/Album Two/03 - Last Station.mp3"
+      ]
+    },
+    "/sdcard/Music/J-POP/Artist B": {
+      "path": "/sdcard/Music/J-POP/Artist B",
+      "subfolders": [
+        { "name": "EP", "path": "/sdcard/Music/J-POP/Artist B/EP", "trackCount": 3, "hasSubfolders": false }
+      ],
+      "trackUris": []
+    },
+    "/sdcard/Music/J-POP/Artist B/EP": {
+      "path": "/sdcard/Music/J-POP/Artist B/EP",
+      "subfolders": [],
+      "trackUris": [
+        "file:///sdcard/Music/J-POP/Artist B/EP/01 - Low Tide.mp3",
+        "file:///sdcard/Music/J-POP/Artist B/EP/02 - Neon Study.mp3",
+        "file:///sdcard/Music/J-POP/Artist B/EP/03 - Midtown Loop.mp3"
+      ]
+    },
+    "/sdcard/Music/Rock": {
+      "path": "/sdcard/Music/Rock",
+      "subfolders": [
+        {
+          "name": "The Foxes",
+          "path": "/sdcard/Music/Rock/The Foxes",
+          "trackCount": 4,
+          "hasSubfolders": false
+        }
+      ],
+      "trackUris": []
+    },
+    "/sdcard/Music/Rock/The Foxes": {
+      "path": "/sdcard/Music/Rock/The Foxes",
+      "subfolders": [],
+      "trackUris": [
+        "file:///sdcard/Music/Rock/The Foxes/01 - Overdrive.mp3",
+        "file:///sdcard/Music/Rock/The Foxes/02 - Quiet Room.mp3",
+        "file:///sdcard/Music/Rock/The Foxes/03 - Broken Radio.mp3",
+        "file:///sdcard/Music/Rock/The Foxes/04 - Slow Climb.mp3"
+      ]
+    },
+    "/sdcard/Music/Classical": {
+      "path": "/sdcard/Music/Classical",
+      "subfolders": [],
+      "trackUris": [
+        "file:///sdcard/Music/Classical/Nocturne in E-flat.flac",
+        "file:///sdcard/Music/Classical/Prelude No.1.flac",
+        "file:///sdcard/Music/Classical/Gymnopedie No.1.flac"
+      ]
+    },
+    "/sdcard/Music/Soundtracks": {
+      "path": "/sdcard/Music/Soundtracks",
+      "subfolders": [],
+      "trackUris": [
+        "file:///sdcard/Music/Soundtracks/Opening Theme.ogg",
+        "file:///sdcard/Music/Soundtracks/Village by the Sea.ogg",
+        "file:///sdcard/Music/Soundtracks/End Credits.ogg"
+      ]
+    }
+  },
+  "tracks": {
+    "file:///sdcard/Music/J-POP/Artist A/Album One/01 - Sunlit Pavement.mp3": {
+      "uri": "file:///sdcard/Music/J-POP/Artist A/Album One/01 - Sunlit Pavement.mp3",
+      "name": "01 - Sunlit Pavement.mp3",
+      "title": "Sunlit Pavement",
+      "artist": "Artist A",
+      "album": "Album One",
+      "duration": 222,
+      "size": 5242880,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/J-POP/Artist A/Album One/02 - Paper Lantern.mp3": {
+      "uri": "file:///sdcard/Music/J-POP/Artist A/Album One/02 - Paper Lantern.mp3",
+      "name": "02 - Paper Lantern.mp3",
+      "title": "Paper Lantern",
+      "artist": "Artist A",
+      "album": "Album One",
+      "duration": 198,
+      "size": 4718592,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/J-POP/Artist A/Album One/03 - Tidebreak.mp3": {
+      "uri": "file:///sdcard/Music/J-POP/Artist A/Album One/03 - Tidebreak.mp3",
+      "name": "03 - Tidebreak.mp3",
+      "title": "Tidebreak",
+      "artist": "Artist A",
+      "album": "Album One",
+      "duration": 241,
+      "size": 5767168,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/J-POP/Artist A/Album One/04 - Evening Ghost.mp3": {
+      "uri": "file:///sdcard/Music/J-POP/Artist A/Album One/04 - Evening Ghost.mp3",
+      "name": "04 - Evening Ghost.mp3",
+      "title": "Evening Ghost",
+      "artist": "Artist A",
+      "album": "Album One",
+      "duration": 275,
+      "size": 6291456,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/J-POP/Artist A/Album Two/01 - First Frost.mp3": {
+      "uri": "file:///sdcard/Music/J-POP/Artist A/Album Two/01 - First Frost.mp3",
+      "name": "01 - First Frost.mp3",
+      "title": "First Frost",
+      "artist": "Artist A",
+      "album": "Album Two",
+      "duration": 210,
+      "size": 5035008,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/J-POP/Artist A/Album Two/02 - Glass Corridor.mp3": {
+      "uri": "file:///sdcard/Music/J-POP/Artist A/Album Two/02 - Glass Corridor.mp3",
+      "name": "02 - Glass Corridor.mp3",
+      "title": "Glass Corridor",
+      "artist": "Artist A",
+      "album": "Album Two",
+      "duration": 188,
+      "size": 4509696,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/J-POP/Artist A/Album Two/03 - Last Station.mp3": {
+      "uri": "file:///sdcard/Music/J-POP/Artist A/Album Two/03 - Last Station.mp3",
+      "name": "03 - Last Station.mp3",
+      "title": "Last Station",
+      "artist": "Artist A",
+      "album": "Album Two",
+      "duration": 302,
+      "size": 7340032,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/J-POP/Artist B/EP/01 - Low Tide.mp3": {
+      "uri": "file:///sdcard/Music/J-POP/Artist B/EP/01 - Low Tide.mp3",
+      "name": "01 - Low Tide.mp3",
+      "title": "Low Tide",
+      "artist": "Artist B",
+      "album": "EP",
+      "duration": 169,
+      "size": 4089446,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/J-POP/Artist B/EP/02 - Neon Study.mp3": {
+      "uri": "file:///sdcard/Music/J-POP/Artist B/EP/02 - Neon Study.mp3",
+      "name": "02 - Neon Study.mp3",
+      "title": "Neon Study",
+      "artist": "Artist B",
+      "album": "EP",
+      "duration": 204,
+      "size": 4929651,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/J-POP/Artist B/EP/03 - Midtown Loop.mp3": {
+      "uri": "file:///sdcard/Music/J-POP/Artist B/EP/03 - Midtown Loop.mp3",
+      "name": "03 - Midtown Loop.mp3",
+      "title": "Midtown Loop",
+      "artist": "Artist B",
+      "album": "EP",
+      "duration": 231,
+      "size": 5505024,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/Rock/The Foxes/01 - Overdrive.mp3": {
+      "uri": "file:///sdcard/Music/Rock/The Foxes/01 - Overdrive.mp3",
+      "name": "01 - Overdrive.mp3",
+      "title": "Overdrive",
+      "artist": "The Foxes",
+      "album": "Slow Climb",
+      "duration": 258,
+      "size": 6186598,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/Rock/The Foxes/02 - Quiet Room.mp3": {
+      "uri": "file:///sdcard/Music/Rock/The Foxes/02 - Quiet Room.mp3",
+      "name": "02 - Quiet Room.mp3",
+      "title": "Quiet Room",
+      "artist": "The Foxes",
+      "album": "Slow Climb",
+      "duration": 220,
+      "size": 5242880,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/Rock/The Foxes/03 - Broken Radio.mp3": {
+      "uri": "file:///sdcard/Music/Rock/The Foxes/03 - Broken Radio.mp3",
+      "name": "03 - Broken Radio.mp3",
+      "title": "Broken Radio",
+      "artist": "The Foxes",
+      "album": "Slow Climb",
+      "duration": 195,
+      "size": 4718592,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/Rock/The Foxes/04 - Slow Climb.mp3": {
+      "uri": "file:///sdcard/Music/Rock/The Foxes/04 - Slow Climb.mp3",
+      "name": "04 - Slow Climb.mp3",
+      "title": "Slow Climb",
+      "artist": "The Foxes",
+      "album": "Slow Climb",
+      "duration": 342,
+      "size": 8388608,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/Classical/Nocturne in E-flat.flac": {
+      "uri": "file:///sdcard/Music/Classical/Nocturne in E-flat.flac",
+      "name": "Nocturne in E-flat.flac",
+      "title": "Nocturne in E-flat, Op. 9 No. 2",
+      "artist": "Frédéric Chopin",
+      "album": "Piano Works",
+      "duration": 273,
+      "size": 26214400,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/Classical/Prelude No.1.flac": {
+      "uri": "file:///sdcard/Music/Classical/Prelude No.1.flac",
+      "name": "Prelude No.1.flac",
+      "title": "Prelude No. 1 in C Major",
+      "artist": "J. S. Bach",
+      "album": "Well-Tempered Clavier",
+      "duration": 142,
+      "size": 14417920,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/Classical/Gymnopedie No.1.flac": {
+      "uri": "file:///sdcard/Music/Classical/Gymnopedie No.1.flac",
+      "name": "Gymnopedie No.1.flac",
+      "title": "Gymnopédie No. 1",
+      "artist": "Erik Satie",
+      "album": "Trois Gymnopédies",
+      "duration": 198,
+      "size": 19922944,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/Soundtracks/Opening Theme.ogg": {
+      "uri": "file:///sdcard/Music/Soundtracks/Opening Theme.ogg",
+      "name": "Opening Theme.ogg",
+      "title": "Opening Theme",
+      "artist": "Various",
+      "album": "Sonare OST",
+      "duration": 132,
+      "size": 3145728,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/Soundtracks/Village by the Sea.ogg": {
+      "uri": "file:///sdcard/Music/Soundtracks/Village by the Sea.ogg",
+      "name": "Village by the Sea.ogg",
+      "title": "Village by the Sea",
+      "artist": "Various",
+      "album": "Sonare OST",
+      "duration": 287,
+      "size": 6815744,
+      "hasMetadata": true
+    },
+    "file:///sdcard/Music/Soundtracks/End Credits.ogg": {
+      "uri": "file:///sdcard/Music/Soundtracks/End Credits.ogg",
+      "name": "End Credits.ogg",
+      "title": "End Credits",
+      "artist": "Various",
+      "album": "Sonare OST",
+      "duration": 401,
+      "size": 9437184,
+      "hasMetadata": true
+    }
+  }
+}

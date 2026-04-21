@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" width="800" height="960">
+  <rect x="0" y="0" width="800" height="960" fill="#fafaf8"/>
+
+  <rect x="0" y="0" width="800" height="80" fill="#2a2a2a"/>
+  <text x="20" y="30" font-family="monospace" font-size="14" font-weight="bold" fill="#ddd">SCREEN 02 / WELCOME</text>
+  <text x="20" y="50" font-family="monospace" font-size="11" fill="#999">Path: /welcome</text>
+  <text x="20" y="68" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-size="11" fill="#999">初回起動のみ表示。アプリの特徴を簡潔に伝える</text>
+
+  <g transform="translate(120, 100)">
+    <rect x="0" y="0" width="360" height="780" rx="24" ry="24"
+          fill="#0f0f0f" stroke="#444" stroke-width="2"/>
+    <rect x="0" y="0" width="360" height="28" fill="#1a1a1a"/>
+    <text x="20" y="19" font-family="sans-serif" font-size="11" fill="#aaa">9:41</text>
+    <g fill="#aaa">
+      <circle cx="335" cy="14" r="3"/>
+      <circle cx="320" cy="14" r="3"/>
+      <circle cx="305" cy="14" r="3"/>
+    </g>
+  </g>
+
+  <g transform="translate(120, 128)">
+    <!-- Heading -->
+    <text x="180" y="120" font-family="'Noto Serif CJK JP', 'Noto Serif JP', serif" font-size="28" font-style="italic" fill="#f5f1e8" text-anchor="middle" font-weight="500">Sonare へようこそ</text>
+
+    <!-- Feature items -->
+    <g transform="translate(40, 200)">
+      <!-- Feature 1 -->
+      <g transform="translate(0, 0)">
+        <circle cx="16" cy="16" r="16" fill="none" stroke="#e8ac53" stroke-width="1.5"/>
+        <text x="16" y="22" font-family="'Noto Serif CJK JP', 'Noto Serif JP', serif" font-size="16" fill="#e8ac53" text-anchor="middle">♪</text>
+        <text x="48" y="14" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-size="14" fill="#f5f1e8" font-weight="500">フォルダそのまま</text>
+        <text x="48" y="32" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-size="11" fill="#8a8578">PCで整理した構造を尊重</text>
+      </g>
+
+      <!-- Feature 2 -->
+      <g transform="translate(0, 80)">
+        <circle cx="16" cy="16" r="16" fill="none" stroke="#e8ac53" stroke-width="1.5"/>
+        <rect x="10" y="10" width="12" height="12" fill="none" stroke="#e8ac53" stroke-width="1.5"/>
+        <text x="48" y="14" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-size="14" fill="#f5f1e8" font-weight="500">完全オフライン</text>
+        <text x="48" y="32" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-size="11" fill="#8a8578">通信一切なし・広告なし</text>
+      </g>
+
+      <!-- Feature 3 -->
+      <g transform="translate(0, 160)">
+        <circle cx="16" cy="16" r="16" fill="none" stroke="#e8ac53" stroke-width="1.5"/>
+        <path d="M 12 10 L 12 22 L 22 16 Z" fill="#e8ac53"/>
+        <text x="48" y="14" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-size="14" fill="#f5f1e8" font-weight="500">バックグラウンド再生</text>
+        <text x="48" y="32" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-size="11" fill="#8a8578">ロック画面から操作可</text>
+      </g>
+
+      <!-- Feature 4 -->
+      <g transform="translate(0, 240)">
+        <circle cx="16" cy="16" r="16" fill="none" stroke="#e8ac53" stroke-width="1.5"/>
+        <path d="M 10 16 L 14 20 L 22 12" fill="none" stroke="#e8ac53" stroke-width="2"/>
+        <text x="48" y="14" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-size="14" fill="#f5f1e8" font-weight="500">データ収集なし</text>
+        <text x="48" y="32" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-size="11" fill="#8a8578">ファイルは外に出ません</text>
+      </g>
+    </g>
+
+    <!-- CTA button -->
+    <g transform="translate(180, 640)">
+      <rect x="-130" y="-24" width="260" height="48" rx="24" fill="#e8ac53"/>
+      <text x="0" y="5" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-size="14" fill="#0f0f0f" text-anchor="middle" font-weight="600">はじめる</text>
+    </g>
+
+    <!-- Page indicator -->
+    <g transform="translate(180, 700)">
+      <circle cx="-10" cy="0" r="3" fill="#e8ac53"/>
+      <circle cx="0" cy="0" r="3" fill="#4a4739"/>
+      <circle cx="10" cy="0" r="3" fill="#4a4739"/>
+    </g>
+  </g>
+
+  <line x1="490" y1="248" x2="500" y2="248"
+        stroke="#888" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="505" y="252" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-size="11" fill="#999">ウェルカム見出し</text>
+  
+
+  <line x1="490" y1="348" x2="500" y2="348"
+        stroke="#888" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="505" y="352" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-size="11" fill="#999">特徴カード</text>
+  <text x="505" y="366" font-family="monospace" font-size="9" fill="#555">アイコン+タイトル+説明</text>
+
+  <line x1="490" y1="768" x2="500" y2="768"
+        stroke="#888" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="505" y="772" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-size="11" fill="#999">CTA ボタン</text>
+  <text x="505" y="786" font-family="monospace" font-size="9" fill="#555">primary / accent色</text>
+
+  <line x1="490" y1="828" x2="500" y2="828"
+        stroke="#888" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="505" y="832" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-size="11" fill="#999">ページインジケータ</text>
+  <text x="505" y="846" font-family="monospace" font-size="9" fill="#555">3ページ想定</text>
+<text x="120" y="892" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-size="11" fill="#666">→ 「はじめる」→ /permission</text>
+<text x="120" y="908" font-family="'Noto Sans CJK JP', 'Noto Sans JP', sans-serif" font-size="11" fill="#666">→ 初回以降は表示しない (Preferencesでフラグ管理)</text>
+</svg>

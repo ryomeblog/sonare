@@ -1,0 +1,8 @@
+dist
+node_modules
+android
+ios
+coverage
+*.min.js
+*.min.css
+package-lock.json

@@ -1,0 +1,18 @@
+{
+  "storages": [
+    {
+      "id": "internal",
+      "name": "内部ストレージ",
+      "path": "/sdcard/Music",
+      "kind": "internal",
+      "trackCount": 248
+    },
+    {
+      "id": "sdcard",
+      "name": "SD カード",
+      "path": "/storage/sdcard1/Music",
+      "kind": "sdcard",
+      "trackCount": 1024
+    }
+  ]
+}
